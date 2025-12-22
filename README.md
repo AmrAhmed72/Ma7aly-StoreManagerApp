@@ -1,6 +1,6 @@
 # Ma7aly-محلي   Store Manager
 
-A complete Flutter application for managing a hardware and paint store with bilingual support (Arabic/English).
+A complete Flutter application for managing a store with bilingual support (Arabic/English).
 
 ## Features
 
